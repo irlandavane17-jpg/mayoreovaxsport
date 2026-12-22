@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151313">
+  <meta name="description" content="Equípate para llegar más lejos. Explora el catálogo VAXSPORT de taekwondo y accesorios deportivos.">
+  <title>VAXSPORT — Equípate para llegar más lejos</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span>PRECIOS DE MAYOREO</span><i aria-hidden="true">✳</i><span>HECHO PARA QUIENES LLEVAN EL TAEKWONDO EN EL CORAZÓN</span><span>VAXSPORT · TAEKWONDO</span></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="VAXSPORT, inicio">
+      <img src="logo.jpg" alt="Logotipo oficial VAXSPORT Taekwondo">
+      <span class="brand-wordmark">VAXSPORT<small>TAEKWONDO</small></span>
+    </a>
+    <button class="menu-toggle icon-button" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#admin" class="mobile-admin" id="mobileAdminOpen">Administración</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button admin-trigger" id="adminOpen" aria-label="Abrir administración" title="Administración">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.3a3.3 3.3 0 1 0 0-6.6 3.3 3.3 0 0 0 0 6.6Z"/><path d="m19.4 15 .1.1a1.8 1.8 0 0 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3 .9v.2a1.8 1.8 0 0 1-3.6 0v-.2a1.8 1.8 0 0 0-3-.9l-.1.1a1.8 1.8 0 0 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-.9-3H3.7a1.8 1.8 0 0 1 0-3.6h.2a1.8 1.8 0 0 0 .9-3l-.1-.1a1.8 1.8 0 0 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3-.9v-.2a1.8 1.8 0 0 1 3.6 0v.2a1.8 1.8 0 0 0 3 .9l.1-.1a1.8 1.8 0 0 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 .9 3h.2a1.8 1.8 0 0 1 0 3.6h-.2a1.8 1.8 0 0 0-.9 3Z"/></svg>
+      </button>
+      <button class="icon-button cart-trigger" id="cartOpen" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        <span class="cart-label">Carrito</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-image" role="img" aria-label="Atleta de taekwondo ajustando su cinturón"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <span class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> DISCIPLINA QUE TE ACOMPAÑA</span>
+        <h1>Lleva el Taekwondo<br>contigo <em>siempre.</em></h1>
+        <p>Accesorios y piezas únicas para celebrar tu camino dentro y fuera del dojang.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#productos">Explorar catálogo <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#nosotros">Conoce nuestra historia <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="VAXSPORT">
+      <div><span class="strip-number">01</span><span>Identidad que se lleva<br><strong>dentro y fuera del dojang.</strong></span></div>
+      <div><span class="strip-number">02</span><span>Accesorios para<br><strong>cada paso del camino.</strong></span></div>
+      <div class="strip-signature">VAXSPORT <span>— TAEKWONDO —</span></div>
+    </section>
+
+    <section class="catalog section-wrap" id="productos">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow"><span class="eyebrow-line"></span> EQUIPO PARA TU CAMINO</span>
+          <h2>Nuestros <em>productos.</em></h2>
+        </div>
+        <p>Encuentra el equipo y los detalles para tu próximo entrenamiento.</p>
+      </div>
+      <div class="catalog-toolbar">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="searchInput" type="search" placeholder="Buscar en la colección..." aria-label="Buscar productos por nombre">
+        </label>
+        <label class="select-wrap"><span class="sr-only">Categoría</span><select id="categoryFilter"><option value="">Todas las categorías</option></select></label>
+        <label class="select-wrap"><span class="sr-only">Color</span><select id="colorFilter"><option value="">Todos los colores</option></select></label>
+        <label class="select-wrap"><span class="sr-only">Medida</span><select id="sizeFilter"><option value="">Todas las medidas</option></select></label>
+        <label class="select-wrap"><span class="sr-only">Disponibilidad</span><select id="availabilityFilter"><option value="">Disponibilidad</option><option value="available">Disponible</option><option value="unavailable">No disponible</option><option value="unknown">Por confirmar</option></select></label>
+        <label class="select-wrap sort-select"><span class="sr-only">Ordenar productos</span><select id="sortFilter"><option value="featured">Orden destacado</option><option value="low">Precio: menor a mayor</option><option value="high">Precio: mayor a menor</option><option value="recent">Más recientes</option></select></label>
+      </div>
+      <div class="price-filter">
+        <span>Precio</span>
+        <label><span class="sr-only">Precio mínimo</span><input id="minPrice" type="number" min="0" placeholder="Mínimo"></label>
+        <span class="price-dash">—</span>
+        <label><span class="sr-only">Precio máximo</span><input id="maxPrice" type="number" min="0" placeholder="Máximo"></label>
+        <button id="clearFilters" class="text-button">Limpiar filtros</button>
+        <span class="result-count" id="resultCount" aria-live="polite"></span>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <span>⌕</span><h3>No encontramos productos</h3><p>Prueba con otra búsqueda o limpia los filtros.</p>
+      </div>
+    </section>
+
+    <section class="about" id="nosotros">
+      <div class="about-image"></div>
+      <div class="about-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span> MÁS QUE EQUIPO</span>
+        <h2>Tu disciplina.<br>Nuestra <em>pasión.</em></h2>
+        <p>VAXSPORT reúne accesorios deportivos y artículos especializados en taekwondo y artes marciales. Una marca con identidad propia, inspirada por quienes entrenan con pasión, constancia y confianza.</p>
+        <a class="text-link" href="#productos">Conoce la colección <span aria-hidden="true">↗</span></a>
+        <div class="about-stamp">VAX<br><span>SPORT</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div>
+        <span class="eyebrow"><span class="eyebrow-line"></span> HABLEMOS</span>
+        <h2>Tu próximo paso<br><em>empieza aquí.</em></h2>
+      </div>
+      <div class="contact-right">
+        <p>¿Buscas un producto o quieres conocer su disponibilidad? Escríbenos y te ayudamos a encontrar lo que necesitas.</p>
+        <a href="#productos" class="button button-blue" id="contactButton">Consultar productos <span aria-hidden="true">↗</span></a>
+        <div class="contact-links" id="socialLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#inicio"><img src="logo.jpg" alt="VAXSPORT"></a>
+    <span>© <span id="year"></span> VAXSPORT · TAEKWONDO</span>
+    <a href="#inicio" class="back-top">VOLVER ARRIBA ↑</a>
+  </footer>
+  <a class="whatsapp-bubble" id="whatsappBubble" href="#" target="_blank" rel="noopener noreferrer" aria-label="Contáctanos por WhatsApp" title="Contáctanos por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2a12.3 12.3 0 0 0-10.5 18.7L4 28l6.3-1.6A12.3 12.3 0 1 0 16 3.2Z"/><path d="M12.1 10.1c-.3-.7-.7-.7-1-.7h-.8c-.3 0-.8.1-1.2.6-.4.4-1.5 1.4-1.5 3.4s1.5 3.9 1.7 4.2c.2.3 2.9 4.7 7.1 6.4 3.5 1.4 4.2 1.1 5 .9.8-.1 2.6-1.1 2.9-2.1.4-1 .4-1.9.3-2.1-.1-.2-.4-.3-.8-.5l-2.8-1.4c-.4-.1-.7-.2-1 .2-.3.4-1.1 1.4-1.4 1.7-.2.3-.5.3-.9.1-.4-.2-1.8-.7-3.4-2.1a12.6 12.6 0 0 1-2.3-2.9c-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7l-1.2-2.8Z"/></svg>
+  </a>
+
+  <div class="overlay" id="productOverlay" aria-hidden="true">
+    <section class="product-dialog" role="dialog" aria-modal="true" aria-labelledby="detailName">
+      <button class="close-button" data-close="productOverlay" aria-label="Cerrar detalle">×</button>
+      <div class="detail-gallery">
+        <div class="detail-main-image">
+          <img id="detailImage" alt="">
+          <button class="gallery-arrow gallery-prev" id="galleryPrev" aria-label="Fotografía anterior">‹</button>
+          <button class="gallery-arrow gallery-next" id="galleryNext" aria-label="Fotografía siguiente">›</button>
+          <button class="zoom-button" id="zoomOpen" aria-label="Ampliar fotografía">⤢</button>
+        </div>
+        <div class="thumbnail-row" id="thumbnailRow"></div>
+      </div>
+      <div class="detail-copy">
+        <span class="eyebrow" id="detailCategory"></span>
+        <h2 id="detailName"></h2>
+        <div class="detail-price" id="detailPrice"></div>
+        <p class="detail-description" id="detailDescription"></p>
+        <div class="detail-specs" id="detailSpecs"></div>
+        <div class="option-fields" id="optionFields"></div>
+        <label class="quantity-label">Cantidad
+          <span class="quantity-control"><button type="button" id="quantityMinus" aria-label="Disminuir cantidad">−</button><input id="detailQuantity" type="number" min="1" value="1" aria-label="Cantidad"><button type="button" id="quantityPlus" aria-label="Aumentar cantidad">+</button></span>
+        </label>
+        <button class="button button-blue add-cart-button" id="addToCart">Agregar al carrito <span aria-hidden="true">＋</span></button>
+        <button class="whatsapp-link" id="detailWhatsapp">Consultar por WhatsApp <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+  </div>
+  <div class="overlay image-overlay" id="zoomOverlay" aria-hidden="true">
+    <button class="close-button zoom-close" data-close="zoomOverlay" aria-label="Cerrar imagen ampliada">×</button>
+    <img id="zoomImage" alt="">
+  </div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Carrito de compras">
+    <div class="drawer-header"><div><span class="eyebrow">TU SELECCIÓN</span><h2>Carrito <em id="cartTitleCount">(0)</em></h2></div><button class="close-button" id="cartClose" aria-label="Cerrar carrito">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary"><div><span>Subtotal</span><strong id="cartSubtotal">Consultar</strong></div><p>El precio final se confirma directamente con VAXSPORT.</p><button class="button button-blue" id="checkoutButton">Continuar por WhatsApp <span aria-hidden="true">↗</span></button></div>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <div class="overlay" id="adminOverlay" aria-hidden="true">
+    <section class="admin-dialog" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <button class="close-button" data-close="adminOverlay" aria-label="Cerrar administración">×</button>
+      <div class="admin-head"><span class="eyebrow">GESTIÓN DE CATÁLOGO</span><h2 id="adminTitle">Administración <em>local.</em></h2><p>Los cambios se guardan en este navegador. No es un panel privado ni sustituye una base de datos o autenticación de servidor.</p></div>
+      <div class="admin-layout">
+        <form id="productForm" class="admin-form">
+          <input type="hidden" id="editId">
+          <label>Nombre del producto<input id="adminName" required maxlength="100"></label>
+          <label>Categoría<input id="adminCategory" list="categoryOptions" required maxlength="70"></label>
+          <datalist id="categoryOptions"></datalist>
+          <label>Descripción<textarea id="adminDescription" rows="3" maxlength="400"></textarea></label>
+          <div class="form-pair"><label>Precio<input id="adminPrice" type="number" min="0" step="0.01" placeholder="Sin precio"></label><label>Disponibilidad<select id="adminAvailability"><option value="">Por confirmar</option><option value="available">Disponible</option><option value="unavailable">No disponible</option></select></label></div>
+          <div class="form-pair"><label>Medidas (separadas por coma)<input id="adminSizes" placeholder="Ej. CH, M, G"></label><label>Colores (separados por coma)<input id="adminColors" placeholder="Ej. Azul, Rojo"></label></div>
+          <label>Material (si se conoce)<input id="adminMaterial"></label>
+          <label>Fotografías del producto<input id="adminPhotos" type="file" accept="image/*" multiple></label>
+          <div class="admin-photo-list" id="adminPhotoList"></div>
+          <div class="admin-form-actions"><button type="button" class="button button-quiet" id="cancelEdit" hidden>Cancelar</button><button type="submit" class="button button-blue" id="saveProduct">Guardar producto</button></div>
+          <p class="storage-note">Las imágenes cargadas se almacenan localmente y están sujetas al espacio disponible del navegador.</p>
+        </form>
+        <div class="admin-list-wrap"><div class="admin-list-title"><h3>Productos</h3><span id="adminProductCount"></span></div><div class="admin-product-list" id="adminProductList"></div></div>
+      </div>
+      <div class="admin-settings">
+        <h3>Datos de contacto oficiales</h3>
+        <p>Deja un campo vacío si todavía no deseas publicarlo. WhatsApp: solo números con código de país.</p>
+        <div class="form-pair"><label>WhatsApp oficial<input id="adminWhatsapp" inputmode="numeric" placeholder="Sin configurar"></label><label>Instagram oficial<input id="adminInstagram" placeholder="URL oficial"></label></div>
+        <label class="currency-setting">Código de moneda para precios<input id="adminCurrency" maxlength="3" placeholder="Sin configurar"><small>Escribe el código de moneda oficial de la tienda, por ejemplo, MXN o USD.</small></label>
+        <button class="button button-quiet" id="saveSettings">Guardar datos de contacto</button>
+      </div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
